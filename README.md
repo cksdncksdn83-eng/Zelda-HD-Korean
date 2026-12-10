@@ -61,3 +61,5 @@ Special thanks to Aclectico and all Zelda: Remastered contributors. Your wonderf
 [박군의 게임노트 YouTube](https://www.youtube.com/@박군의게임노트)
 
 즐거운 게임 되세요!
+
+RDB-S6XN-3975
