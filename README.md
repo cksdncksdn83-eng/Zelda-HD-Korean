@@ -1,4 +1,4 @@
-# 젤다의 전설 HD 한글패치 V0.8
+# 젤다의 전설 HD 한글패치 V0.9
 
 The Legend of Zelda: Remastered v1.3 Korean Patch
 
